@@ -1,0 +1,43 @@
+name: agrodrive
+description: "AgroDrive - Akıllı Tarımsal Operasyon ve Verimlilik Platformu"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  provider: ^6.1.2
+  
+  # Maps & Location
+  flutter_map: ^7.0.0
+  latlong2: ^0.9.1
+  geolocator: ^13.0.1
+  
+  # HTTP & API
+  http: ^1.2.2
+  
+  # Storage
+  shared_preferences: ^2.3.3
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  
+  # UI & Utilities
+  intl: ^0.19.0
+  fl_chart: ^0.68.0
+  syncfusion_flutter_charts: ^27.1.42
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
